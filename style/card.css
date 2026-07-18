@@ -1,0 +1,198 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+
+
+:root{
+   --bg-color: hsl(47, 88%, 63%);
+   --card-background: hsl(0, 0%, 100%);
+   --gray-first: hsl(0, 0%, 42%);
+   --gray-second: hsl(0, 0%, 7%);
+   --attribution: hsl(228, 45%, 44%);
+}
+
+body{
+   background-color: var(--bg-color);
+   font-family: figtree;
+}
+
+.container{
+   width: 100%;
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.container .card-container{
+   border: 2.5px solid rgb(61, 59, 59);
+   border-radius: 20px;
+   width: fit-content;
+   background-color: var(--card-background);
+   padding: 1.2%;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+  box-shadow:7px 7px 0 0 black;
+}
+
+
+
+.container .card-container .card-image img{
+   border-radius: 10px;
+   width: fit-content;
+   
+}
+
+.container .card-container main{
+display: flex;
+flex-direction: column;
+gap: 20px;
+font-family: figtree;
+
+
+}
+.container .card-container main .intro-text{
+   width: 30%;
+   background-color: var(--card-background);
+
+}
+
+.container .card-container main .intro-text p{
+   text-align: center;
+   color: black;
+   background-color: var(--bg-color);
+   font-size: 16px;
+   font-weight: 900;
+   border-radius: 5px;
+   padding-block: 5px;
+}
+
+.container .card-container main .date{
+   font-size: 16px;
+   color: var(--gray-second);
+   font-weight: bold;
+   display: flex;
+   flex-direction: column;
+
+}
+
+.container .card-container main .heading h2{
+font-weight: 900;
+
+
+}
+
+.container .card-container main .heading h2:hover{
+color: var(--bg-color);
+cursor: pointer;
+
+
+}
+
+.container .card-container main .page-paragraph p{
+font-weight: bold;
+color: var(--gray-first);
+
+
+}
+
+.container .card-container main .prof-image{
+display: flex;
+align-items: center;
+width: 45%;
+justify-content: space-between;
+
+}
+
+.container .card-container main .prof-image img{
+   width: 25%;
+
+}
+
+.container .card-container main .prof-image p{
+   font-weight: 900;
+
+}
+
+  .attribution { 
+   font-size: 0.6875rem; 
+   text-align: center;
+ }
+    .attribution a { 
+      color: hsl(228, 45%, 44%);
+    }
+
+@media (max-width: 340px) {
+  body{
+   background-color: var(--bg-color);
+   font-family: figtree;
+}
+
+.container{
+   width: 100%;
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+  
+   
+
+   
+}
+
+.container .card-container{
+   border: 2.5px solid rgb(61, 59, 59);
+   border-radius: 20px;
+   width: 92%;
+   background-color: var(--card-background);
+   display: flex;
+   height: fit-content;
+   padding: 12px;
+    
+   
+}
+
+.container .card-container .card-image img{
+   border-radius: 10px;
+   width: 100%;
+   
+}
+
+.container .card-container main{
+display: flex;
+flex-direction: column;
+font-family: figtree;
+gap: 15px;
+
+}
+
+
+.container .card-container main .intro-text p{
+
+   font-weight: 700;
+}
+
+.container .card-container main .heading h2{
+font-weight: 800;
+font-size: 22px;
+
+
+}
+
+.container .card-container main .page-paragraph p{
+
+font-size: 13px;
+
+}
+
+.container .card-container main .prof-image img{
+   width: 20%;
+
+}
+
+}
